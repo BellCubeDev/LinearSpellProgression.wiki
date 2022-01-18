@@ -1,8 +1,6 @@
-# **Creating a Plugin**
-
 Linear Spell Progression has its own format for plugins. First, download the Plugin Development Kit from [releases](../releases). Below is an overview of the plugin and a guide to editing it.
 
-## Plugin Structure
+# Plugin Structure
 
 The plugin is made of a Package and at least 4 FormLists, arranged in a tree structure.
 
