@@ -4,6 +4,13 @@ Linear Spell Progression has its own format for plugins. First, download the Plu
 
 The plugin is made of a Package and at least 4 FormLists, arranged in a tree structure.
 
+<!-- That's a comment!
+GitHub didn't like my list mixing, so raw HTML it is.
+<ul> = Unordered List
+<ol> = Ordered List
+<li> = List Item
+Use a slash before the tag (e.g. </ul>) to make a closing tag.
+This is a comment closing!-->
 <ul><li>Master List (in LinearSpellProgression.esl)<ul type="disc">
   <li>YOUR Plugin!
     <ol type="1" start="0">
