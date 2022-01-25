@@ -4,6 +4,10 @@ Linear Spell Progression has its own format for plugins. First, download the Plu
 
 The plugin is made of a Package and at least 4 FormLists, arranged in a tree structure.
 
+![There's an image here with a diagram. Don't worry, a text-based version is shown below!](https://raw.githubusercontent.com/BellCubeDev/LinearSpellProgression/main/Images/LSP%20Master%20List%20Format.svg)
+
+<details>
+  <summary>Text-based diagram</summary>
 <!-- That's a comment!
 GitHub didn't like my list mixing, so raw HTML it is.
 <ul> = Unordered List
@@ -62,6 +66,7 @@ This is a comment closing!-->
      </ol>
   </ul></li>
 </ul>
+</details>
 
 ## *Package??!*
 
