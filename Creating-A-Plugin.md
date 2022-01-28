@@ -1,4 +1,4 @@
-Linear Spell Progression has its own format for plugins. First, download the Plugin Development Kit from [releases](../../releases). Below is an overview of the plugin and a guide to editing it. For testing, use [Don't Eat Spell Tomes](https://www.nexusmods.com/skyrimspecialedition/mods/43095/).
+Linear Spell Progression has its own format for plugins. First, download the Plugin Development Kit from [releases](../releases). Below is an overview of the plugin and a guide to editing it. For testing, use [Don't Eat Spell Tomes](https://www.nexusmods.com/skyrimspecialedition/mods/43095/).
 
 # Plugin Structure
 
