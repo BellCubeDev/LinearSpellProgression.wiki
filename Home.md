@@ -1,6 +1,6 @@
 # Linear Spell Progression
 
-Linear Spell Progression (LSP) is a framework developed by BellCube Dev for easily adding spell prerequisites. You can read about [the technical details](Technical-Details) or [creating a plugin](Creating-a-Plugin/) here on this wiki.
+Linear Spell Progression (LSP) is a framework developed by BellCube Dev for easily adding spell prerequisites. You can read about [how it works](How-it-Works/), [the technical details](Technical-Details) or [creating a plugin](Creating-a-Plugin/) here on this wiki.
 
 ## Compatibility
 
