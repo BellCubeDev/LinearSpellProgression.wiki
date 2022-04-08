@@ -10,4 +10,4 @@ Linear Spell Progression is designed in every aspect to be as compatible as poss
 
 ## Creating LSP Plugins
 
-Designed with modularity in mind, LSP plugins are as simple to create as the engine allows, and can easily be done entirely through xEdit. See [the full guide](Creating a Plugin) for the full run-down.
+Designed with modularity in mind, LSP plugins are as simple to create as the engine allows, and can easily be done entirely through xEdit. See [the full guide](Creating-a-Plugin/) for the full run-down.
